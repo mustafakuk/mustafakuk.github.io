@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fiske — Support / Destek</title>
+<link rel="stylesheet" href="/support/style.css" />
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/support/">← All apps</a>
+
+  <section id="en">
+    <h1>Fiske — Support</h1>
+    <p class="lang-switch"><strong>English</strong> · <a href="#tr">Türkçe</a></p>
+    <p>Fiske is a flick football game: pull your piece back, let go and shoot the ball into the goal.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <h3>How do I play?</h3>
+      <p>On your turn, drag one of your pieces backwards and release it. The longer the pull, the harder the shot. Score more goals than your opponent before the clock runs out.</p>
+
+      <h3>Which modes are there?</h3>
+      <p>Single player against the computer, 1v1 and 2v2 on the same device, a tournament, and online 1v1 through Game Center. Every mode except online works without internet.</p>
+
+      <h3>Online play does not find a match.</h3>
+      <p>Make sure you are signed in to Game Center (Settings → Game Center) and connected to the internet. An opponent has to be searching at the same time; you can also invite a friend from the Game Center screen.</p>
+
+      <h3>What are the season pass and packs?</h3>
+      <p>Every match gives XP. Levels unlock free rewards; the optional season pass unlocks the pass track too. Packs are one-time cosmetic sets (pitches, balls, kits and trails). Cosmetics never affect gameplay.</p>
+
+      <h3>How do I restore purchases?</h3>
+      <p>Open the bag button in the menu and tap "Satın alımları geri yükle" (Restore purchases) while signed in with the Apple Account that made the purchase.</p>
+
+      <h3>How do I turn vibration off?</h3>
+      <p>Tap the phone icon at the top right of the menu.</p>
+
+      <h3>How do I reset my progress?</h3>
+      <p>All game data is stored only on your device. Deleting and reinstalling the app resets your XP and unlocked rewards. Purchases come back with "Satın alımları geri yükle" (Restore purchases).</p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>Found a bug or have an idea? Email <a href="mailto:mstfkuk@gmail.com">mstfkuk@gmail.com</a>. Include your device model and iOS version.</p>
+    <p class="muted">Privacy policy: <a href="/privacy/fiske.html">mustafakuk.github.io/privacy/fiske.html</a></p>
+  </section>
+
+  <hr id="lang-divider" />
+
+  <section id="tr" lang="tr">
+    <h1>Fiske — Destek</h1>
+    <p class="lang-switch"><a href="#en">English</a> · <strong>Türkçe</strong></p>
+    <p>Fiske bir parmak futbolu oyunudur: pulunu geri çek, bırak ve topu kaleye gönder.</p>
+
+    <h2>Sıkça sorulan sorular</h2>
+    <div class="faq">
+      <h3>Nasıl oynanır?</h3>
+      <p>Sıra sendeyken pullarından birini geriye sürükle ve bırak. Ne kadar çekersen vuruş o kadar sert olur. Süre bitmeden rakibinden çok gol at.</p>
+
+      <h3>Hangi modlar var?</h3>
+      <p>Bilgisayara karşı tek kişi, aynı cihazda 1v1 ve 2v2, turnuva ve Game Center ile online 1v1. Online dışındaki tüm modlar internetsiz çalışır.</p>
+
+      <h3>Online maç bulunmuyor.</h3>
+      <p>Game Center'a giriş yaptığından (Ayarlar → Game Center) ve internete bağlı olduğundan emin ol. Aynı anda arayan bir rakip olmalı; Game Center ekranından bir arkadaşını da davet edebilirsin.</p>
+
+      <h3>Sezon bileti ve paketler nedir?</h3>
+      <p>Her maç XP verir. Seviyeler ücretsiz ödülleri açar; isteğe bağlı sezon bileti bilet yolunu da açar. Paketler bir kez alınan kozmetik setlerdir (saha, top, forma ve iz). Kozmetikler oyunu hiçbir şekilde etkilemez.</p>
+
+      <h3>Satın aldıklarımı nasıl geri yüklerim?</h3>
+      <p>Menüdeki çanta düğmesine dokun ve satın almayı yapan Apple Hesabı açıkken "Satın alımları geri yükle"ye bas.</p>
+
+      <h3>Titreşimi nasıl kapatırım?</h3>
+      <p>Menünün sağ üstündeki telefon simgesine dokun.</p>
+
+      <h3>İlerlememi nasıl sıfırlarım?</h3>
+      <p>Tüm oyun verileri yalnızca cihazında saklanır. Uygulamayı silip yeniden yüklemek XP'ni ve açılan ödülleri sıfırlar. Satın aldıkların "Satın alımları geri yükle" ile geri gelir.</p>
+    </div>
+
+    <h2>İletişim</h2>
+    <p>Hata mı buldun, fikrin mi var? <a href="mailto:mstfkuk@gmail.com">mstfkuk@gmail.com</a> adresine yaz. Cihaz modelini ve iOS sürümünü ekle.</p>
+    <p class="muted">Gizlilik politikası: <a href="/privacy/fiske.html">mustafakuk.github.io/privacy/fiske.html</a></p>
+  </section>
+</div>
+
+<script>
+(function () {
+  var en = document.getElementById('en');
+  var tr = document.getElementById('tr');
+  var divider = document.getElementById('lang-divider');
+  function show(lang) {
+    en.style.display = lang === 'en' ? '' : 'none';
+    tr.style.display = lang === 'tr' ? '' : 'none';
+    divider.style.display = 'none';
+  }
+  var fromHash = location.hash === '#tr' ? 'tr' : (location.hash === '#en' ? 'en' : null);
+  var device = (navigator.language || 'en').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+  show(fromHash || device);
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-switch a'), function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      var lang = link.getAttribute('href') === '#tr' ? 'tr' : 'en';
+      history.replaceState(null, '', '#' + lang);
+      show(lang);
+      window.scrollTo(0, 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>
