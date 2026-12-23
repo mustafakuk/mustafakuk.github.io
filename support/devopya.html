@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Devopya — Support / Destek</title>
+<link rel="stylesheet" href="/support/style.css" />
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/support/">← All apps</a>
+
+  <section id="en">
+    <h1>Devopya — Support</h1>
+    <p class="lang-switch"><strong>English</strong> · <a href="#tr">Türkçe</a></p>
+    <p>Devopya is a simulator that teaches server infrastructure by building it and breaking it. It works on iPhone, iPad and Mac.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <h3>Is it a real server?</h3>
+      <p>No. Everything on the map is a simulation on your device. Nothing you break affects a real system.</p>
+
+      <h3>What does Pro include?</h3>
+      <p>Past shifts and random failures, the other five interviews, the remaining explainers and race topics, config files as a zip, and the monthly cost estimate. It is a one-time purchase, not a subscription.</p>
+
+      <h3>I bought Pro but it is locked</h3>
+      <p>On the Build tab, tap the system name, open Devopya Pro and tap “Restore purchase”. Use the same Apple Account you bought it with.</p>
+
+      <h3>Can I use Pro on my iPad and Mac too?</h3>
+      <p>Yes, with the same Apple Account. If it does not open by itself, tap “Restore purchase”.</p>
+
+      <h3>A shared link does not open</h3>
+      <p>Copy the whole message, tap the system name in the app and tap “Paste”.</p>
+
+      <h3>Where is my old system?</h3>
+      <p>Tap the system name and look under “My systems”.</p>
+
+      <h3>How do I change the language?</h3>
+      <p>Tap the system name and choose “Language”.</p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>For help, bug reports or feedback, email <a href="mailto:mstfkuk@gmail.com">mstfkuk@gmail.com</a>. We usually reply within a few days.</p>
+    <p class="muted"><a href="/privacy/devopya.html#en">Privacy Policy</a> · <a href="/terms/devopya.html#en">Terms of Use</a></p>
+  </section>
+
+  <hr id="lang-divider" />
+
+  <section id="tr" lang="tr">
+    <h1>Devopya — Destek</h1>
+    <p class="lang-switch"><a href="#en">English</a> · <strong>Türkçe</strong></p>
+    <p>Devopya, sunucu altyapısını kurarak ve bozarak öğreten bir simülatördür. iPhone, iPad ve Mac'te çalışır.</p>
+
+    <h2>Sıkça sorulan sorular</h2>
+    <div class="faq">
+      <h3>Bu gerçek bir sunucu mu?</h3>
+      <p>Hayır. Haritadaki her şey cihazında çalışan bir simülasyon. Bozduğun hiçbir şey gerçek bir sistemi etkilemez.</p>
+
+      <h3>Pro’da neler var?</h3>
+      <p>Geçmiş nöbetler ve rastgele arızalar, diğer beş mülakat, kalan anlatımlar ve yarış konuları, ayar dosyalarını zip olarak alma ve aylık maliyet tahmini. Tek seferlik satın alma, abonelik değil.</p>
+
+      <h3>Pro aldım ama kilitli görünüyor</h3>
+      <p>Kur sekmesinde sistem adına dokun, Devopya Pro’yu aç ve “Satın almayı geri yükle”ye dokun. Satın aldığın Apple hesabını kullan.</p>
+
+      <h3>Pro’yu iPad ve Mac’te de kullanabilir miyim?</h3>
+      <p>Evet, aynı Apple hesabıyla. Kendiliğinden açılmazsa “Satın almayı geri yükle”ye dokun.</p>
+
+      <h3>Paylaşılan bağlantı açılmıyor</h3>
+      <p>Mesajın tamamını kopyala, uygulamada sistem adına dokun ve “Yapıştır”a bas.</p>
+
+      <h3>Eski sistemim nerede?</h3>
+      <p>Sistem adına dokun, “Sistemlerim” listesine bak.</p>
+
+      <h3>Dili nasıl değiştiririm?</h3>
+      <p>Sistem adına dokun ve “Dil”i seç.</p>
+    </div>
+
+    <h2>İletişim</h2>
+    <p>Yardım, hata bildirimi veya öneri için <a href="mailto:mstfkuk@gmail.com">mstfkuk@gmail.com</a> adresine yaz. Genellikle birkaç gün içinde yanıtlıyoruz.</p>
+    <p class="muted"><a href="/privacy/devopya.html#tr">Gizlilik Politikası</a> · <a href="/terms/devopya.html#tr">Kullanım Koşulları</a></p>
+  </section>
+</div>
+
+<script>
+(function () {
+  var en = document.getElementById('en');
+  var tr = document.getElementById('tr');
+  var divider = document.getElementById('lang-divider');
+  function show(lang) {
+    en.style.display = lang === 'en' ? '' : 'none';
+    tr.style.display = lang === 'tr' ? '' : 'none';
+    divider.style.display = 'none';
+  }
+  var fromHash = location.hash === '#tr' ? 'tr' : (location.hash === '#en' ? 'en' : null);
+  var device = (navigator.language || 'en').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+  show(fromHash || device);
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-switch a'), function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      var lang = link.getAttribute('href') === '#tr' ? 'tr' : 'en';
+      history.replaceState(null, '', '#' + lang);
+      show(lang);
+      window.scrollTo(0, 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>
