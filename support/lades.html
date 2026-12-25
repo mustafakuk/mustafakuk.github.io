@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lades — Support / Destek</title>
+<link rel="stylesheet" href="/support/style.css" />
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/support/">← All apps</a>
+
+  <section id="en">
+    <h1>Lades — Support</h1>
+    <p class="lang-switch"><strong>English</strong> · <a href="#tr">Türkçe</a></p>
+    <p>Lades is a free app for making friendly dares with friends, locking time capsules and playing one small game a day. The app is in Turkish.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <h3>How do I start?</h3>
+      <p>Create a group, or join your friend's group with their 8-character invite code. You only need a name.</p>
+
+      <h3>How do I invite friends?</h3>
+      <p>In the Group (Grup) tab, tap "Daveti kopyala" and send the text to them.</p>
+
+      <h3>Can I be in more than one group?</h3>
+      <p>Yes, up to 10. Tap the group name at the top left of the Group tab to switch, create or join. You play the daily game once and your score goes to all your groups.</p>
+
+      <h3>When does a capsule open?</h3>
+      <p>On the date you chose. Until then nobody can open it in the app, including the person who wrote it.</p>
+
+      <h3>I do not get reminders.</h3>
+      <p>Check Group settings → Hatırlatmalar and your phone's notification settings. Something a friend adds is scheduled after you open the app once.</p>
+
+      <h3>How do I report or block someone?</h3>
+      <p>For a dare or a capsule, tap Seçenekler → Bildir. For a person, open Group settings → Üyeler.</p>
+
+      <h3>I changed phones. Is my group gone?</h3>
+      <p>If you linked Google or Apple, sign in the same way on the new phone and your groups come back. If you never linked an account, ask for the invite code and join again.</p>
+
+      <h3>How do I delete my account?</h3>
+      <p>Group settings → "Gruptan çık ya da hesabı sil" → "Hesabımı sil".</p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>Found a bug, or have a complaint or an idea? Email <a href="mailto:mstfkuk@gmail.com">mstfkuk@gmail.com</a>. For bugs, include your phone model and iOS version.</p>
+    <p class="muted"><a href="/privacy/lades.html">Privacy Policy</a> · <a href="/terms/lades.html">Terms of Use</a></p>
+  </section>
+
+  <hr id="lang-divider" />
+
+  <section id="tr" lang="tr">
+    <h1>Lades — Destek</h1>
+    <p class="lang-switch"><a href="#en">English</a> · <strong>Türkçe</strong></p>
+    <p>Lades, arkadaşlarınla iddiaya girdiğin, kapsül kilitlediğin ve her gün küçük bir oyun oynadığın ücretsiz bir uygulama.</p>
+
+    <h2>Sıkça sorulan sorular</h2>
+    <div class="faq">
+      <h3>Nasıl başlarım?</h3>
+      <p>Grup kur ya da arkadaşının 8 karakterlik davet koduyla katıl. Sadece bir ad yazman yeterli.</p>
+
+      <h3>Arkadaşımı nasıl çağırırım?</h3>
+      <p>Grup sekmesinde "Daveti kopyala"ya bas, çıkan yazıyı ona gönder.</p>
+
+      <h3>Birden fazla gruba girebilir miyim?</h3>
+      <p>Evet, en fazla 10 gruba. Grup sekmesinde sol üstteki grup adına basıp grup değiştirir, kurar ya da katılırsın. Günün oyununu bir kere oynarsın, skorun bütün gruplarına yazılır.</p>
+
+      <h3>Kapsül ne zaman açılır?</h3>
+      <p>Seçtiğin gün. O güne kadar yazan dahil kimse uygulamada açamaz.</p>
+
+      <h3>Hatırlatma gelmiyor.</h3>
+      <p>Grup ayarları → Hatırlatmalar'a ve telefonunun bildirim ayarlarına bak. Arkadaşının eklediği bir şeyin hatırlatması, sen uygulamayı bir kere açınca kurulur.</p>
+
+      <h3>Birini nasıl bildirir ya da engellerim?</h3>
+      <p>İddia ve kapsül için Seçenekler → Bildir. Kişi için Grup ayarları → Üyeler.</p>
+
+      <h3>Telefon değiştirdim, grubum gitti mi?</h3>
+      <p>Google ya da Apple hesabını bağladıysan yeni telefonda aynı yolla gir, grupların geri gelir. Bağlamadıysan davet kodunu isteyip yeniden katıl.</p>
+
+      <h3>Hesabımı nasıl silerim?</h3>
+      <p>Grup ayarları → "Gruptan çık ya da hesabı sil" → "Hesabımı sil".</p>
+    </div>
+
+    <h2>İletişim</h2>
+    <p>Hata mı buldun, şikâyetin ya da fikrin mi var? <a href="mailto:mstfkuk@gmail.com">mstfkuk@gmail.com</a> adresine yaz. Hataysa telefonunun modelini ve iOS sürümünü ekle.</p>
+    <p class="muted"><a href="/privacy/lades.html#tr">Gizlilik Politikası</a> · <a href="/terms/lades.html#tr">Kullanım Şartları</a></p>
+  </section>
+</div>
+
+<script>
+(function () {
+  var en = document.getElementById('en');
+  var tr = document.getElementById('tr');
+  var divider = document.getElementById('lang-divider');
+  function show(lang) {
+    en.style.display = lang === 'en' ? '' : 'none';
+    tr.style.display = lang === 'tr' ? '' : 'none';
+    divider.style.display = 'none';
+  }
+  var fromHash = location.hash === '#tr' ? 'tr' : (location.hash === '#en' ? 'en' : null);
+  var device = (navigator.language || 'en').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+  show(fromHash || device);
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-switch a'), function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      var lang = link.getAttribute('href') === '#tr' ? 'tr' : 'en';
+      history.replaceState(null, '', '#' + lang);
+      show(lang);
+      window.scrollTo(0, 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>
